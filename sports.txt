@@ -1,0 +1,10 @@
+Ravi,Cricket,12
+Anil,Cricket,16
+Sneha,Badminton,14
+Kiran,Football,19
+Meena,Badminton,17
+Rahul,Cricket,22
+Priya,Football,13
+Arjun,Football,16
+Divya,Cricket,15
+Suresh,Badminton,24
